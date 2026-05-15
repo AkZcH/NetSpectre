@@ -1,0 +1,15 @@
+/target/
+
+# Generated packet captures from local runs
+/output*.pcap
+/*.pcap
+
+# Local editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local environment files
+.env
+.env.*
